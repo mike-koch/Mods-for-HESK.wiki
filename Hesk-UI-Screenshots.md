@@ -5,21 +5,21 @@
 * **Hesk UI**: 1.1.0
 
 ## Contents
-* Client Dashboard (Homepage)
-* Submit Ticket (Client-side)
-* View Ticket (Client-side)
-* Knowledgebase Home (Client-side)
-* Knowledgebase Article (Client-side)
-* Admin Dashboard
-* View Ticket (Admin-side)
-* Manage Users (Admin-side)
-* Manage Categories (Admin-side)
-* Manage Canned Responses (Admin-side)
-* Manage Knowledgebase Structure (Admin-side)
-* Manage Knowledgebase Article (Admin-side)
-* Reports
-* Settings
-* Mail
+* [Client Dashboard (Homepage)](#client-dashboard-homepage)
+* [Submit Ticket (Client-side)](#submit-ticket-client-side)
+* [View Ticket (Client-side)](#view-ticket-client-side)
+* [Knowledgebase Home (Client-side)](#knowledgebase-home-client-side)
+* [Knowledgebase Article (Client-side)](#knowledgebase-article-client-side)
+* [Admin Dashboard](#admin-dashboard)
+* [View Ticket (Admin-side)](#view-ticket-admin-side)
+* [Manage Users](#manage-users)
+* [Manage Categories](#manage-categories)
+* [Manage Canned Responses](#manage-canned-responses)
+* [Manage Knowledgebase Structure](#manage-knowledgebase-structure)
+* [Manage Knowledgebase Article](#manage-knowledgebase-article)
+* [Reports](#reports)
+* [Settings](#settings)
+* [Mail](#mail)
 
 ### Client Dashboard (Homepage)
 ![Original Dashboard](http://mkochcs.com/images/hesk-screenshots/dashboard-original.PNG)
