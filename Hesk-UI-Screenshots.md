@@ -4,6 +4,8 @@
 * **Hesk**: 2.5.3
 * **Hesk UI**: 1.1.0
 
+***Right-click on any image and select "Open image in new tab" to open the full-size image***
+
 ## Contents
 * [Client Dashboard (Homepage)](#client-dashboard-homepage)
 * [Submit Ticket (Client-side)](#submit-ticket-client-side)
