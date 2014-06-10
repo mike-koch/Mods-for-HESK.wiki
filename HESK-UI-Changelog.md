@@ -1,0 +1,1 @@
+The HESK UI changelog will be posted here as a permanent place for all changelogs, as the PHP Junkyards forum post is getting too long.
