@@ -1,3 +1,6 @@
+**June 28 2014:** *Version 1.2.0*
+- Staff members now have the ability to manage ticket statuses. You can now create, rename, change the color of the text, and delete statuses! Additionally, you can set multiple statuses as "closed"/resolved statuses, while specifying which status pertains to which action (such as "ticket closed by staff" vs. "ticket closed by customer").
+
 **June 09 2014:** *Version 1.1.6*
 - Ticket List and email suggestion dialog layout has been fixed on Firefox.
 - Reference to non-existent variable has been fixed on the admin_ticket.php page (only visible when running in debug mode).
