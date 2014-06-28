@@ -2,12 +2,12 @@
 - Ticket List and email suggestion dialog layout has been fixed on Firefox.
 - Reference to non-existent variable has been fixed on the admin_ticket.php page (only visible when running in debug mode).
 
-**Update June 07 2014:** *Version 1.1.5*
+**June 07 2014:** *Version 1.1.5*
 - The viewport meta tag has been added, allowing for mobile devices to leverage the mobile theme.
 - Visual tooltips are now shown when hovering over an icon that does not have text associated with it (ex. the auto-assign lightning bolt).
 - The HESK UI theme colors can be modified via the hesk_ui_settings.inc.php file.
 
-**Update May 21 2014:** *Version 1.1.3*
+**May 21 2014:** *Version 1.1.3*
 - Several strings have been contentified, allowing for translations.
 - Page shown after client-side ticket submissions has been updated to look like the rest of Hesk UI.
 - Hesk UI version number is now in a separate settings file and is visible on the Hesk settings page.
