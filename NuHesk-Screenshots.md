@@ -1,8 +1,8 @@
-**Order:** Screenshots are in order of original layout first, followed by the Hesk UI layout.
+**Order:** Screenshots are in order of original layout first, followed by the NuHesk layout.
 
 **Versions Shown in Screenshots:**
 * **Hesk**: 2.5.3
-* **Hesk UI**: 1.1.0
+* **NuHesk**: 1.1.0
 
 ***Right-click on any image and select "Open image in new tab" to open the full-size image***
 
