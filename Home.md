@@ -1,4 +1,4 @@
-NuHesk is a collection of mods for Hesk v2.x that gives Hesk a new look and feel, as well as new features to the open-source helpdesk PHP software.  View the links below for information about Hesk UI.
+NuMods is a collection of mods for Hesk v2.x that gives Hesk a new look and feel, as well as new features to the open-source helpdesk PHP software.  View the links below for information about NuMods.
 
 * [Changelog](https://github.com/mkoch227/Hesk/wiki/HESK-UI-Changelog)
 * [Screenshots](https://github.com/mkoch227/Hesk/wiki/Hesk-UI-Screenshots)
