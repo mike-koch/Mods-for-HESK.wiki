@@ -1,4 +1,4 @@
-**Order:** Screenshots are in order of original layout first, followed by the NuHesk layout.
+**Order:** Screenshots are in order of original layout first, followed by the NuMods layout.
 
 **Versions Shown in Screenshots:**
 * **Hesk**: 2.5.3
