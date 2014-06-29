@@ -1,4 +1,4 @@
-New in version v1.1.5 is the ability to easily modify the colors of the NuHesk theme.  All colors are defined in the `nuHesk_settings.inc.php` file.  Below is the representation of each color "name" to its respective location in NuHesk:
+New in version v1.1.5 is the ability to easily modify the colors of the NuHesk theme.  All colors are defined in the `nuMods_settings.inc.php` file.  Below is the representation of each color "name" to its respective location in NuHesk:
 
  - `navbarBackgroundColor`: The main color of the top navigation bar. This applies to both the client and staff-side.  It defaults to `#414a5c` (dark blue).
  - `navbarBrandColor`: The text color of the "brand" on the left (also the name of the Help Desk). It defaults to `#d4dee7` (a gray color).
