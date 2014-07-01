@@ -1,3 +1,7 @@
+**June 30 2014:** *Version 1.2.1*
+- Layout for viewing ticket replies on mobile devices has been fixed.
+- The `viewport` meta tag has been re-added to the header.inc.php and headerAdmin.inc.php files.
+
 **June 28 2014:** *Version 1.2.0*
 - Staff members now have the ability to manage ticket statuses. You can now create, rename, change the color of the text, and delete statuses! Additionally, you can set multiple statuses as "closed"/resolved statuses, while specifying which status pertains to which action (such as "ticket closed by staff" vs. "ticket closed by customer").
 
