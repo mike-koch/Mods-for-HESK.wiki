@@ -1,3 +1,6 @@
+**July 13 2014:** *Version 1.2.2*
+- Multilanguage support has been fixed. The language can be changed on the create/view ticket pages via the "Quick Help" section.
+
 **June 30 2014:** *Version 1.2.1*
 - Layout for viewing ticket replies on mobile devices has been fixed.
 - The `viewport` meta tag has been re-added to the header.inc.php and headerAdmin.inc.php files.
