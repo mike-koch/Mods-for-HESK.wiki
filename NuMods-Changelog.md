@@ -1,6 +1,9 @@
 **August 5 2014:** *Version 1.2.4*
 - HESK has been updated to version 2.5.5
 
+**July 23 2014:** *Version 1.2.3*
+- Issue #22 has been resolved. Users can now create a new ticket even when there are multiple pages of search results.
+
 **July 13 2014:** *Version 1.2.2*
 - Multilanguage support has been fixed. The language can be changed on the create/view ticket pages via the "Quick Help" section.
 
