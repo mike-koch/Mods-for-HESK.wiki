@@ -1,3 +1,12 @@
+**September 7 2014:** *Version 1.3.0*
+ - Minor layout changes made to the staff homepage/dashboard
+ - Ticket table columns can now be added / removed dynamically, allowing for showing of ticket owner and any enabled custom fields.
+ - Additional updates to improve usability on mobile devices
+ - The "Change language to" text only appears when multilanguage is enabled.
+ - Minor UI changes to the "quick help" sections
+ - Navigation menus now have the option to have icons displayed next to them. They can be displayed by changing the `$nuMods_settings['show_icons']` setting from `0` to `1` in `nuMods_settings.inc.php`.
+ - ***EXPERIMENTAL:*** Right-to-left text support. This can be enabled by setting `$nuMods_settings['rtl']` to `1` in `nuMods_settings.inc.php`.  This feature is currently considered experimental, and any issues encountered should be reported via the GitHub issue tracker.
+
 **August 5 2014:** *Version 1.2.4*
 - HESK has been updated to version 2.5.5
 
