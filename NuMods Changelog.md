@@ -1,3 +1,6 @@
+**September 28 2014:** *Version 1.4.1*
+ - Fix to the upgrade SQL that was causing the upgrade to 1.4.0 to be impossible.
+
 **September 28 2014:** *Version 1.4.0*
  - **BUGFIX:** #51: The "Forgot Tracking ID" dialog no longer shows up by default when viewing the view ticket page.
  - **BUGFIX:** #50: Deleting multiple statuses no longer causes an inconsistency on which statuses are deleted.
