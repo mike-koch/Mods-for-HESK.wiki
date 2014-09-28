@@ -1,3 +1,15 @@
+**September 28 2014:** *Version 1.4.0*
+ - **BUGFIX:** #51: The "Forgot Tracking ID" dialog no longer shows up by default when viewing the view ticket page.
+ - **BUGFIX:** #50: Deleting multiple statuses no longer causes an inconsistency on which statuses are deleted.
+ - **BUGFIX:** #48: The print ticket page uses consistent styling for custom fields.
+ - **BUGFIX:** #47: The panel layout on the admin dashboard is now corrected for when there are no tickets in the results table.
+ - All NuMods settings can be managed on the settings page.
+ - The ticket dashboard can automatically refresh based on the user's automatic refresh value on their profile.
+ - The help desk can now be placed into maintenance mode (the back-end is still accessible in maintenance mode).
+ - The e-mail requirement is no longer required for tickets created by a staff member.
+ - IP addresses and email addresses can be banned, causing visitors using banned IPs/emails to not be able to submit tickets (*IP bans are not possible in POP3 fetching / e-mail piping*).
+ - A ticket can now have "child" tickets (and can have a "parent").
+
 **September 7 2014:** *Version 1.3.0*
  - Minor layout changes made to the staff homepage/dashboard
  - Ticket table columns can now be added / removed dynamically, allowing for showing of ticket owner and any enabled custom fields.
