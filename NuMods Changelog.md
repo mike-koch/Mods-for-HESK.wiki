@@ -1,3 +1,17 @@
+**October 26 2014:** *Version 1.5.0*
+ - **BUGFIX** #52: Some content has been contentified that was not in 1.4.1
+ - **BUGFIX** #55: Email should not be a required field when editing the original message on the staff-end.
+ - **BUGFIX** #56: The ticket table on the admin dashboard has been improved on mobile devices.
+ - #53: Modified the column widths under the General NuMods settings tab to allow translations to fit more properly.
+ - #54: Languages now support a `custom-text.php` file so language file updates won't overwrite custom text.
+ - #59: Staff members can be disabled/enabled rather than deleting them entirely
+ - #61: Admins can now indicate who can view the admin page, including other admins. Only admins with the "manage settings" permission can assign this permission to new/other users.
+ - #62: Users can set the default setting for the "Don't send email notification to the customer" checkbox when replying to a ticket.
+ - #64: IP addresses now link to a WHOIS lookup (via whois.domaintools.com)
+ - #65: No one is able to edit the "God Admin" (ID = 1); the user with ID = 1 can edit their profile, but no one else.
+ - #70: Notes now display below the green bar, keeping consistent with the default HESK layout.
+ - #75: The delete link no longer appears for the currently logged in user
+
 **September 28 2014:** *Version 1.4.1*
  - Fix to the upgrade SQL that was causing the upgrade to 1.4.0 to be impossible.
 
