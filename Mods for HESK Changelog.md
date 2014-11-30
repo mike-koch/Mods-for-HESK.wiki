@@ -1,3 +1,21 @@
+**November 30 2014:** *Version 1.6.0*
+ - **BUGFIX** #77: The print ticket page now properly renders custom fields in groups of 3 per row, rather than all in one row.
+ - **BUGFIX** #78: The ticket view page for customers is now properly rendered when customer priority is turned off.
+ - **BUGFIX** #82: Assign-to drop down now shows active users (missing `'` around the `1` in the SQL query. Ticket view also shows assigned user under owner instead of "Unassigned".
+ - **BUGFIX** #84 : Fixed the "Manage Help Desk Settings" permission (a file was still being ignored by git that should not have been).
+ - #85: The Mods for HESK version number is now stored in the database, thus no longer requiring to replace the `modsForHesk_settings.inc.php` file unless actual functionality is added to that file.
+ - #83: NuMods is now known as "Mods for HESK" to improve discovery by outside visitors.
+ - #81: There is now a live demo available at http://mods-for-hesk.mkochcs.com/demo
+ - #80: Upgrade logic for database updates has been improved.
+ - #74: New tickets can be modeled after an existing ticket by clicking the "Create new ticket using contact information" button on any existing ticket. All contact fields plus custom fields will be copied over to the new ticket form.
+ - #73: The customer will be emailed when a ticket has been marked as a "closed" status.
+ - #72: The height of the "green bar" has been decreased, saving screen space.
+ - #71: Admins now have the ability to restrict users from changing their notification settings.
+ - #68: Notes can now be edited, rather having to delete and re-add them.
+ - #67: Attachments can now be added to notes. Note attachments follow the same requirements as ticket attachments.
+ - #66: Admins can now request emails for notes added to any ticket, not just tickets assigned to them.
+ - #63: All links in a ticket now open in a new tab.
+
 **October 26 2014:** *Version 1.5.0*
  - **BUGFIX** #52: Some content has been contentified that was not in 1.4.1
  - **BUGFIX** #55: Email should not be a required field when editing the original message on the staff-end.
