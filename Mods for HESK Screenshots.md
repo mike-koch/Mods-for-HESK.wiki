@@ -1,8 +1,8 @@
-**Order:** Screenshots are in order of original layout first, followed by the NuMods layout.
+**Order:** Screenshots are in order of original layout first, followed by the Mods for HESK layout.
 
 **Versions Shown in Screenshots:**
 * **Hesk**: 2.5.3
-* **NuMods**: 1.1.0
+* **Mods for HESK**: 1.1.0
 
 ***Right-click on any image and select "Open image in new tab" to open the full-size image***
 
