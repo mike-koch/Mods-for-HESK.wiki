@@ -1,3 +1,6 @@
+**December 03 2014:** *Version 1.6.1*
+ - The settings page no longer shows a white screen for some users.
+
 **November 30 2014:** *Version 1.6.0*
  - **BUGFIX** #77: The print ticket page now properly renders custom fields in groups of 3 per row, rather than all in one row.
  - **BUGFIX** #78: The ticket view page for customers is now properly rendered when customer priority is turned off.
