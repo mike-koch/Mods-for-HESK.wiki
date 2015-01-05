@@ -1,3 +1,14 @@
+**January 05 2015:** *Version 1.7.0*
+- **BUGFIX** #90: Fixed redirect in Mods for HESK installation procedure
+- **BUGFIX** #97: Running a new installation of Mods for HESK no longer sets the incorrect status for tickets
+- **BUGFIX** #98: Re-opening another user's ticket no longer results in an "Invalid email file" error
+- **BUGFIX** #99: An error no longer occurs for some users when the help desk attempts to send an email to a blank email address
+- **BUGFIX** #102: The system's MySQL version has been re-added to the settings page
+- #30: The ability to require customers to verify their e-mail address has been added. If a user is submitting a ticket for the first time for their e-mail, the customer must click an activation link to verify their e-mail. Once verified, the e-mail can be used in the future without having to re-verify. Tickets created, but are waiting verification will not be available to staff.
+- #91: Custom fields now support multiple languages via the `text.php` and/or `custom-text.php` language files. Date and multiselect custom fields have also been added.
+- #93: The language dropdown now appears on the header of the help desk, rather than on the submit/view ticket pages.
+- #103: Improved feedback during installation process when an error occurs.
+
 **December 03 2014:** *Version 1.6.1*
  - The settings page no longer shows a white screen for some users.
 
