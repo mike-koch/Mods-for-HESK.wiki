@@ -1,3 +1,22 @@
+**March 01 2015:** *Version 2.0.0*
+- **CRITICAL:** #118 Fixed an XSS exploit in the "Create New Ticket for Same Contact" button
+- **BUGFIX:** #114 Fixed an issue where the page would stop loading for the customer when the date custom field was being used.
+- **BUGFIX:** #119 Fixed an issue where some HTML ID values for custom fields were invalid, causing the Select/Deselect all buttons to break on multiselect custom fields.
+- **BUGFIX:** #121 Fixed an issue for some users that were missing the `statuses` key on the `tickets` table 
+- **BUGFIX:** #122 Updated files that were not following the new status logic
+- **BUGFIX:** #147 Fixed tooltip issues with users using Internet Explorer 11
+- **BUGFIX:** #133 New tickets now use the new ticket status selection
+- #92 Mods for HESK is now compatible with HESK 2.6.1, and **incompatible** with HESK 2.5.5
+- #96 Ability to view images attached to tickets without having to download (staff-side only)
+- #105 Staff now has the option for changing a customer's language, allowing for accurately localized emails
+- #106 Support for HTML email templates
+- #112 Support for a new "email" custom field. This field will allow email addresses to be added to the Cc / Bcc field when sending emails.
+- #113: Support for the `theme-color` meta tag
+- #124 The installation user experience has been overhauled
+- #126 Support for Mailgun API
+- #127 FontAwesome has been updated to v4.3.0
+- #128 Bootstrap has been updated to v3.3.2
+
 **January 05 2015:** *Version 1.7.0*
 - **BUGFIX** #90: Fixed redirect in Mods for HESK installation procedure
 - **BUGFIX** #97: Running a new installation of Mods for HESK no longer sets the incorrect status for tickets
