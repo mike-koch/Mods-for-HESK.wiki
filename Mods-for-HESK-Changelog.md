@@ -1,3 +1,8 @@
+**March 08 2015:** *Version 2.0.1*
+- **BUGFIX:** #158 Fixed ticket list layout in email for HTML-formatted emails
+- **BUGFIX:** #159 Fixed issue where HTML emails were not being sent out when using POP3 fetching / email piping
+- **BUGFIX:** #161 Fixed styling of submit button when showing the submit notice
+
 **March 01 2015:** *Version 2.0.0*
 - **CRITICAL:** #118 Fixed an XSS exploit in the "Create New Ticket for Same Contact" button
 - **BUGFIX:** #114 Fixed an issue where the page would stop loading for the customer when the date custom field was being used.
