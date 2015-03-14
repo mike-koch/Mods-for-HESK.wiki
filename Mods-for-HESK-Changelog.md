@@ -1,3 +1,16 @@
+**March 14 2015:** *Version 2.1.0*
+- **BUGFIX:** #162 Messages are properly formatted when using HTML-formatted emails
+- **BUGFIX:** #163 "Go back" text in the knowledgebase now uses the language file
+- **BUGFIX:** #164 Increased width of login field to allow for longer translations, and for reCAPTCHA
+- **BUGFIX:** #165 Fixed alignment issues when using reCAPTCHA
+- **BUGFIX:** #166 User verification URL fixed when using HTML-formatted emails
+- #140 Install console now provides more information during installation
+- #148 Current status of `modsForHesk_settings.inc.php` is now on the sidebar on the settings page
+- #150 "Send email notification to the customer" is automatically deselected if the email field is blank when creating a new ticket (admin-side)
+- #151 Some code refactoring
+- #152 Ability to disable Bootstrap theming via the settings page
+- #160 Added update checking for Mods for HESK (similar to HESK's update checking)
+
 **March 08 2015:** *Version 2.0.1*
 - **BUGFIX:** #158 Fixed ticket list layout in email for HTML-formatted emails
 - **BUGFIX:** #159 Fixed issue where HTML emails were not being sent out when using POP3 fetching / email piping
