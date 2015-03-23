@@ -1,3 +1,14 @@
+**March 23 2015:** *Version 2.1.1*
+- #174 Mods for HESK is now compatible with HESK 2.6.2
+- **BUGFIX:** #173 Fix XSS exploit in `placeholder` attributes
+- **BUGFIX:** #175 Fix layout issues when HESK is configured to display reply form on top
+- **BUGFIX:** #177 Fixed issue where "can change notification settings" permission was always checked. This did not affect behavior of the selected option; however it would always be checked when editing the user.
+- **BUGFIX:** #178 Fixed issue where turning off autoassign would also make it impossible to select/deselect the "can manage helpdesk settings" option
+- **BUGFIX:** #180 Fixed major issue with email verifications.
+- #168 The user is now able to uninstall Mods for HESK via the `/install` directory. The uninstaller only handles database changes.
+- #170 The default visibility of knowledgebase articles (Published / Private / Draft) can be selected in the settings screen (Mods for HESK > General)
+- #176 Improved layout of attachments to improve usability for different screen resolutions
+
 **March 14 2015:** *Version 2.1.0*
 - **BUGFIX:** #162 Messages are properly formatted when using HTML-formatted emails
 - **BUGFIX:** #163 "Go back" text in the knowledgebase now uses the language file
