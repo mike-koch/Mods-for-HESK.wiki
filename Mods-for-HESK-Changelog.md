@@ -1,3 +1,12 @@
+**April 22 2015:** *Version 2.2.1*
+- **BUGFIX** #210: Fixed issue where single tick marks would surround language field on ticket screen
+- **BUGFIX** #213: Fixed issue where a 0 byte attachment would sometimes be sent after closing ticket
+- **BUGFIX** #214: Fixed issue where some e-mail clients would incorrectly parse the email if attachments were present
+- **BUGFIX** #216: Fixed issue where number of views would not be displayed for knowledgebase articles
+- **BUGFIX** #217: Fixed issue where file extensions that were not all lowercase would not be properly identified in the attachments section
+- **BUGFIX** #225: Fixed issue where new statuses could not be created
+- #216: Minor UI changes to the knowledgebase index page
+
 **April 13 2015:** *Version 2.2.0*
 - **BUGFIX** #181 Fixed issue where some users couldn't update their preferences and auto-refresh values
 - **BUGFIX** #182 Fixed issue where the "can manage help desk" settings would not appear when auto-assign was turned off.
