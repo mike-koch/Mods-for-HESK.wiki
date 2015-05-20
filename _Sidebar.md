@@ -1,2 +1,2 @@
-- Home
-- Changelog
+- [Home](https://github.com/mkoch227/Mods-for-HESK/wiki)
+- [Changelog](https://github.com/mkoch227/Mods-for-HESK/wiki/Mods-for-HESK-Changelog/)
