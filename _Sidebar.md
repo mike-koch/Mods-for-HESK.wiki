@@ -3,3 +3,4 @@
 - Features
   - [Custom Ticket Statuses](https://github.com/mkoch227/Mods-for-HESK/wiki/Custom-Ticket-Statuses)
   - [Ticket Table Autorefresh](https://github.com/mkoch227/Mods-for-HESK/wiki/Ticket-Table-Autorefresh)
+  - [Parent / Child Relationships](https://github.com/mkoch227/Mods-for-HESK/wiki/Parent-Child-Relationships)
