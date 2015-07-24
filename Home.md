@@ -1,1 +1,1 @@
-** The wiki has been moved to [Confluence](http://modsforhesk.atlassian.net/wiki). **
+**The wiki has been moved to [Confluence](http://modsforhesk.atlassian.net/wiki).**
